@@ -1,0 +1,18 @@
+
+[
+  {
+    "origin": [
+      "http://localhost:3000",
+      "https://chart0926.web.app",
+      "https://chart0926.firebaseapp.com",
+      "https://9000-firebase-chart3-1758686382972.cluster-xpmcxs2fjnhg6xvn446ubtgpio.cloudworkstations.dev",
+      "https://9000-firebase-chart0929-1758849207799.cluster-xpmcxs2fjnhg6xvn446ubtgpio.cloudworkstations.dev"
+    ],
+    "method": ["GET", "POST", "PUT", "HEAD"],
+    "responseHeader": [
+      "Content-Type",
+      "Access-Control-Allow-Origin"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]
